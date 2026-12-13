@@ -23,13 +23,6 @@ installer, or benchmark here, and no claim is a performance guarantee.**
   and the open research problem of merging LoRA factors across heterogeneous
   clients - the combined variant is not the published DiLoCo algorithm).
 
-## Status
-
-Idea stage. The sensible first milestone, per the review, is a single-machine
-prototype testing the two most consequential local claims: preemption and resume
-latency, and peak QLoRA VRAM on the actual GPU. No federated infrastructure exists
-or is running.
-
 ## Runnable prototype
 
 `hive_sim.py` is a toy simulation of the federated aggregation loop: a few
@@ -57,4 +50,12 @@ there is a specific GPU and a small experiment to test on it.
 
 ---
 
+
+### Status
+
+
+Idea stage. The sensible first milestone, per the review, is a single-machine
+prototype testing the two most consequential local claims: preemption and resume
+latency, and peak QLoRA VRAM on the actual GPU. No federated infrastructure exists
+or is running.
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
