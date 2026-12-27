@@ -58,4 +58,7 @@ Idea stage. The sensible first milestone, per the review, is a single-machine
 prototype testing the two most consequential local claims: preemption and resume
 latency, and peak QLoRA VRAM on the actual GPU. No federated infrastructure exists
 or is running.
+
+The work on this repository is tracked in its [issues](https://github.com/irvan-putra/mimpi/issues).
+
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
