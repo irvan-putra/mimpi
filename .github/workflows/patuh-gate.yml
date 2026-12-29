@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   source-gate:
-    uses: irvan-putra/patuh/.github/workflows/release-gate.yml@8b75a20eeab7fae7349818c56da05648f03936c3
+    uses: irvan-putra/patuh/.github/workflows/release-gate.yml@a48d47d8434e831eec49875fc1e10f45fa7a39c1
     with:
       app: mimpi
       published: false
