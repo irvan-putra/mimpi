@@ -61,4 +61,10 @@ or is running.
 
 The work on this repository is tracked in its [issues](https://github.com/irvan-putra/mimpi/issues).
 
+## Roadmap
+
+- [#2 Coverage: there is no page script to measure here](https://github.com/irvan-putra/mimpi/issues/2)
+- [#3 Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/mimpi/issues/3)
+
+
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
