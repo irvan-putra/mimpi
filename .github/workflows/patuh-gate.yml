@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   source-gate:
-    uses: irvan-putra/patuh/.github/workflows/release-gate.yml@c8b0dc1519dd54ab2e8c6c023cd04b02b5446e9f
+    uses: irvan-putra/patuh/.github/workflows/release-gate.yml@231e8db17e0c038440499f069607bdef1f55173b
     with:
       app: mimpi
       published: false
@@ -25,6 +25,6 @@ jobs:
     # Every commit a push carries is authored and committed by somebody this
     # repository records, and the guard copies it carries are the ones its own
     # ci/guards.pin records.
-    uses: irvan-putra/cetakan/.github/workflows/identity-guard.yml@0e3a3ed3e960cd3cdcef6fb26147d75d850848fb
+    uses: irvan-putra/cetakan/.github/workflows/identity-guard.yml@06458181b83309e9af6b7de90cafbc34d9073af2
     with:
       before: ${{ github.event.before }}
